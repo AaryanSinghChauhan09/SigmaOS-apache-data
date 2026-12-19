@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apache-data-maintenance
-description: Maintain SigmaOS-apache-data (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-apache-data (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-apache-data Maintenance & Parity Skill
