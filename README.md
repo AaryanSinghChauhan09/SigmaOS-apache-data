@@ -1,6 +1,6 @@
 # SigmaOS-apache-data
 
-GitHub description is a placeholder; component scope remains unclassified.
+Apache ecosystem integration.
 
 - **Category:** Web Services
 - **Engine:** web_server
