@@ -4,7 +4,7 @@ Apache ecosystem integration.
 
 ## Overview
 
-`SigmaOS-apache-data` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-apache-data` — Scaffold stub — consolidated into SigmaOS-userland. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
