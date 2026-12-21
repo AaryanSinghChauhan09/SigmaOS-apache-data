@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-apache-data"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub — consolidated into SigmaOS-userland"
 version = "0.1.0"
 tier = 4
 

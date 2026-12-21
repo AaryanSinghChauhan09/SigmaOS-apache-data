@@ -1,6 +1,6 @@
 # SigmaOS-apache-data
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-userland
 - **Language:** Rust · **Maturity:** unknown
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** none detected
