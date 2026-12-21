@@ -1,6 +1,6 @@
 # SigmaOS-apache-data Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-userland
 
 ## Component contract
 
