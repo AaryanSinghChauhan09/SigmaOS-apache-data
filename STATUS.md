@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Apache ecosystem integration.
+- **Description:** Scaffold stub — consolidated into SigmaOS-userland
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-apache-data` · Version `0.1.0` · Kind `web_server` · Category `Web Services`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
