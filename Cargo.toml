@@ -3,6 +3,7 @@ name = "sigmaos_apache_data"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-data"
 description = "Scaffold stub — consolidated into SigmaOS-userland"
 
 [lib]
